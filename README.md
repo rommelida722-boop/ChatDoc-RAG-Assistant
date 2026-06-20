@@ -25,12 +25,10 @@
 ### 1. 环境准备
 请确保本机已安装并运行 [Ollama](https://ollama.com/)，并在终端中拉取所需模型（例如：`ollama run qwen:0.5b`）。
 
-### 2. 克隆与安装依赖
+### 2. 克隆与安装依赖、启动
 ```bash
 git clone [https://github.com/你的用户名/你的仓库名.git](https://github.com/你的用户名/你的仓库名.git)
 cd 你的仓库名
 pip install -r requirements.txt
-
-### 3. 一键启动
 streamlit run app.py
 启动后，浏览器会自动打开http://localhost:8501
